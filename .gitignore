@@ -1,0 +1,7 @@
+/log_converter
+/log_converter.exe
+/rebuilt.dat
+/smartlogs.xml
+*.o
+__pycache__/
+.vscode/
