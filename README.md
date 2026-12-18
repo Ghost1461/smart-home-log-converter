@@ -161,5 +161,3 @@ smart-home-log-converter/
 
 - Taha Buğra Küçükenez
 - Ayla Shamsi
-
-The portfolio version retains the original record layout, data and schema, and includes targeted corrections to CSV parsing, sorting configuration bounds, XML escaping, zero handling, help output, and validation exit codes.
